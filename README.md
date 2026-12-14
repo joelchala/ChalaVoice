@@ -17,7 +17,7 @@ Popup compacto, Mini Barra Flotante en Shadow DOM, Modo Inspector visual, motor 
 
 - **Sitio oficial (Suite Chala):** [chaladev.site](https://chaladev.site/) · [Ficha del producto](https://chaladev.site/products/chalavoice)
 - **Autor y mantenimiento:** Joel Rafael Chala García / Coposys SRL ([info@chaladev.site](mailto:info@chaladev.site))
-- **Tiendas:** [GitHub Releases](https://github.com/joelchala/ChalaVoice/releases) · [Opera Add-ons](https://addons.opera.com/developer/) *(en preparación)* · Microsoft Edge Add-ons *(en preparación)* · Mozilla Firefox AMO *(paquete listo)* · Chrome Web Store *(pendiente de cupo)*
+- **Tiendas** (estado al 14/12/2026): [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chalavoice-%E2%80%94-lector-en-vo/bbbkadfoedalobnhamgbnmkbbicmnlgc) (publicada, `1.1.0`) · [Opera Add-ons](https://addons.opera.com/developer/) *(`1.1.0` enviada, en moderación)* · [GitHub Releases](https://github.com/joelchala/ChalaVoice/releases) · Mozilla Firefox AMO *(paquete listo, sin publicar)* · Chrome Web Store *(sin enviar (cupo de la cuenta lleno))*
 - **Licencia:** [MIT](LICENSE.txt)
 - **Privacidad:** [no recopila ni transmite datos](PRIVACY.md)
 
